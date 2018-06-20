@@ -1,0 +1,3 @@
+# CMyNotes
+This came from the pain od opening manually a few apps to review and comment attachments that arrive through email App.
+The idea is open the attachment, review, annotate and send it to the sender all from the same app.
