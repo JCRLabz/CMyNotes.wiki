@@ -1,4 +1,5 @@
 # CMyNotes
+![Logo](https://github.com/JCRLabz/CMyNotes/blob/master/CMyNotes/Images.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png)
 ### Idea
 This came from the pain of opening manually a few apps to review and comment attachments that arrive through email App.
 The idea is open the attachment, review, annotate and send it to the sender all from the same app.
